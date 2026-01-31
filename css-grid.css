@@ -1,0 +1,50 @@
+:root {
+    --color1: #e0f122;
+    --color2: #0d9176;
+    --color3: #a19bf9;
+    --color4: #fff;
+    --color5: #adbcf8;
+    --width: 80%;
+}
+
+
+/**,
+*::before,
+*::after {
+    box-sizing: border-box;
+}/*/
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: var(--color5);
+}
+
+.main_area {
+    width: var(--width);
+    margin: 20px auto;
+    background-color: var(--color1);
+    padding: 10px;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.child {
+    background: var(--color2);
+    width: var(--width);
+    padding: 10px;
+    color: var(--color4);
+    flex-basis: 28%;
+}
+
+.child a {
+    background: var(--color1);
+    color: var(--color2);
+    display: inline-block;
+    transition: 0.5s;
+    padding: 10px 20px;
+    text-decoration: none;
+}
